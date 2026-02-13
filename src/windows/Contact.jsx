@@ -1,6 +1,6 @@
 import WindowWrapper from "#hoc/WindowWrapper";
 import { useState } from "react";
-import { Copy, Check } from "lucide-react";
+import { Copy, Check, Link } from "lucide-react";
 import { contactLinks } from "#constants";
 import WindowControls from "#components/WindowControls";
 
@@ -39,7 +39,7 @@ const Contact = () => {
         <div className="w-full p-5 flex flex-col">
           {/* Micro bio line */}
           <h2 className="text-lg text-gray-600 text-cover">
-            Frontend & Web3 dev · Writer · Always learning
+            Full Stack Developer · Always learning
           </h2>
 
           {/* Status + preferred hint */}
@@ -48,7 +48,7 @@ const Contact = () => {
           </p>
 
           {/* Copy email button */}
-          <div className="mt-4 flex items-center justify-center">
+          <div className="mt-4 flex items-center justify-center gap-4">
             <button
               type="button"
               onClick={handleCopy}
@@ -67,6 +67,14 @@ const Contact = () => {
                 </>
               )}
             </button>
+            <a
+              href="https://linktr.ee/akaverselive"
+              className="group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
+                     hover:shadow-md hover:bg-gray-50 active:scale-[0.98] transition"
+            >
+              <Link className="size-4 text-gray-600 group-hover:text-gray-800 transition" />
+              linktree: akaverselive
+            </a>
           </div>
         </div>
       </div>

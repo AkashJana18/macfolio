@@ -11,6 +11,7 @@ import Finder from "#windows/Finder";
 import TextFile from "#windows/text";
 import ImageFile from "#windows/Image";
 import Contact from "#windows/Contact";
+import Photos from "#windows/Photos";
 
 gsap.registerPlugin(Draggable);
 
@@ -28,6 +29,7 @@ const App = () => {
       <TextFile />
       <ImageFile />
       <Contact />
+      <Photos />
     </main>
   );
 };

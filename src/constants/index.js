@@ -577,11 +577,10 @@ import {
   FaDev,
   FaDiscord,
   FaInstagram,
-  FaEnvelope,
   FaMedium,
+  FaYoutube,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import { MdOutlineMail } from "react-icons/md";
 export const contactLinks = [
   {
     id: "linkedin",
@@ -591,10 +590,10 @@ export const contactLinks = [
     color: "text-[#0A66C2]",
   },
   {
-    id: "gmail",
-    name: "Email",
-    href: "mailto:akashjana663@gmail.com",
-    icon: MdOutlineMail,
+    id: "youtube",
+    name: "Youtube",
+    href: "https://www.youtube.com/@akaverselive",
+    icon: FaYoutube,
     color: "text-[#EA4335]",
   },
   {
@@ -607,7 +606,7 @@ export const contactLinks = [
   {
     id: "discord",
     name: "Discord",
-    href: "https://discord.com/users/etherious_natsu_dragoneel",
+    href: "https://discord.com/invite/DzkNvwbgc8",
     icon: FaDiscord,
     color: "text-[#5865F2]",
   },

@@ -8,6 +8,16 @@ const Contact = () => {
   const [copied, setCopied] = useState(false);
 
   const email = "akashjana663@gmail.com";
+  const socialStyles = {
+    linkedin: { tile: "social-link social-link-linkedin", icon: "social-icon" },
+    youtube: { tile: "social-link social-link-youtube", icon: "social-icon" },
+    twitter: { tile: "social-link social-link-x", icon: "social-icon" },
+    discord: { tile: "social-link social-link-discord", icon: "social-icon" },
+    medium: { tile: "social-link social-link-medium", icon: "social-icon" },
+    dev: { tile: "social-link social-link-dev", icon: "social-icon" },
+    instagram: { tile: "social-link social-link-instagram", icon: "social-icon" },
+  };
+
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(email);
@@ -52,7 +62,7 @@ const Contact = () => {
             <button
               type="button"
               onClick={handleCopy}
-              className="group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
+              className="contact-action group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
                      hover:shadow-md hover:bg-gray-50 active:scale-[0.98] transition"
             >
               {copied ? (
@@ -69,7 +79,7 @@ const Contact = () => {
             </button>
             <a
               href="https://linktr.ee/akaverselive"
-              className="group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
+              className="contact-action group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
                      hover:shadow-md hover:bg-gray-50 active:scale-[0.98] transition"
             >
               <Link className="size-4 text-gray-600 group-hover:text-gray-800 transition" />
@@ -78,8 +88,8 @@ const Contact = () => {
           </div>
         </div>
       </div>
-      <div className="flex items-center justify-center gap-4 p-6 bg-white/90 backdrop-blur-xl rounded-2xl shadow-xl">
-        {contactLinks.map(({ id, name, href, icon: Icon, color }) => (
+      <div className="contact-socials">
+        {contactLinks.map(({ id, name, href, icon: Icon }) => (
           <a
             key={id}
             href={href}
@@ -87,10 +97,9 @@ const Contact = () => {
             rel="noopener noreferrer"
             aria-label={name}
             title={name}
+            className={socialStyles[id]?.tile || "social-link"}
           >
-            <Icon
-              className={`size-16 ${color} group-hover:scale-110 transition transition-all duration-100 hover:scale-110 hover:-translate-y-1 m-1`}
-            />
+            <Icon className={socialStyles[id]?.icon || "social-icon"} />
           </a>
         ))}
       </div>

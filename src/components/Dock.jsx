@@ -59,6 +59,10 @@ const Dock = () => {
     if (!app.canOpen) return () => {};
     const window = windows[app.id];
     if (window.isOpen) {
+      if (window.isMinimized) {
+        openWindow(app.id);
+        return;
+      }
       closeWindow(app.id);
     } else {
       openWindow(app.id);

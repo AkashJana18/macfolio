@@ -40,7 +40,11 @@ const WindowWrapper = (Component, windowKey) => {
     useGSAP(() => {
       const el = ref.current;
       if (!el) return;
+      const header = el.querySelector("#window-header");
       const [instance] = Draggable.create(el, {
+        trigger: header || el,
+        cancel:
+          "input, textarea, button, a, select, option, [contenteditable='true']",
         onPress: () => focusWindow(windowKey),
       });
       draggableRef.current = instance;

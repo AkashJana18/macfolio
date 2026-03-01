@@ -242,48 +242,59 @@ body.theme-dark {
   }
 
   #terminal {
-    @apply w-xl absolute top-32 left-1/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+    @apply w-[min(760px,92vw)] h-[min(520px,70vh)] absolute top-24 left-[10vw] bg-[#10141a] shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden flex flex-col border border-black/30;
 
     h2 {
       @apply font-bold text-sm text-center w-full;
     }
 
-    .techstack {
-      @apply text-sm font-roboto p-5;
+    .terminal-shell {
+      @apply flex flex-1 min-h-0 flex-col overflow-hidden bg-[#0b0f14] text-[#d7e0ea] font-roboto;
+    }
 
-      .label {
-        @apply flex items-center ms-10 mt-7;
-      }
+    .terminal-screen {
+      @apply flex-1 min-h-0 overflow-y-auto px-5 py-4;
+      scrollbar-width: thin;
+    }
 
-      .content {
-        @apply py-5 my-5 border-y border-dashed space-y-1;
+    .terminal-output {
+      @apply min-h-full text-[13px] leading-6;
+    }
 
-        li {
-          .check {
-            @apply text-[#00A154] w-5;
-          }
+    .terminal-block {
+      @apply mb-3;
+    }
 
-          h3 {
-            @apply font-semibold text-[#00A154] w-32 ms-5;
-          }
+    .terminal-line {
+      @apply flex items-start gap-3;
+    }
 
-          ul {
-            @apply flex items-center gap-3;
-          }
-        }
-      }
+    .terminal-prompt {
+      @apply text-[#7ee787] whitespace-nowrap font-semibold;
+    }
 
-      .footnote {
-        @apply text-[#00A154] space-y-1;
+    .terminal-command {
+      @apply break-all text-[#f3f6fb];
+    }
 
-        p {
-          @apply flex items-center;
+    .terminal-response {
+      @apply whitespace-pre-wrap text-[#aab6c5];
+    }
 
-          svg {
-            @apply w-5 me-5;
-          }
-        }
-      }
+    .terminal-link {
+      @apply text-[#76c8ff] underline underline-offset-2 transition-opacity hover:opacity-80;
+    }
+
+    .terminal-form {
+      @apply pt-1;
+    }
+
+    .terminal-input-wrap {
+      @apply relative flex-1 min-w-0;
+    }
+
+    .terminal-input {
+      @apply w-full min-w-0 bg-transparent border-none outline-none p-0 text-[#f3f6fb] caret-[#7ee787];
     }
   }
 
@@ -647,7 +658,6 @@ body.theme-dark {
   }
 
   #txtfile .p-6,
-  #terminal .techstack,
   #contact .p-5,
   #contact .p-6 {
     @apply text-gray-300;

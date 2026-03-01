@@ -67,6 +67,14 @@ body.theme-dark {
       @apply text-sm font-medium text-black;
     }
 
+    .nav-logo {
+      @apply h-4 w-auto;
+    }
+
+    .nav-icon {
+      @apply h-4 w-4 object-contain transition duration-200;
+    }
+
     .control-center {
       @apply relative;
     }
@@ -388,13 +396,15 @@ body.theme-dark {
       @apply p-5 flex-1 min-h-0 overflow-y-auto;
 
       ul {
-        @apply grid grid-cols-5 gap-2.5 auto-rows-[88px];
+        columns: 3;
+        column-gap: 14px;
 
         li {
-          @apply opacity-0;
+          @apply opacity-0 mb-3 overflow-hidden rounded-2xl bg-gray-100 border border-gray-200 cursor-pointer;
+          break-inside: avoid;
 
           img {
-            @apply size-full object-cover rounded-lg transition-transform duration-300;
+            @apply block w-full h-auto transition-transform duration-300;
           }
 
           &:hover {
@@ -402,27 +412,23 @@ body.theme-dark {
               @apply scale-[1.03];
             }
           }
-
-          &:first-child {
-            @apply row-span-3 col-span-3;
-          }
-
-          &:nth-child(2) {
-            @apply row-span-3 col-span-2;
-          }
-
-          &:nth-child(3) {
-            @apply row-span-2 col-span-3;
-          }
-
-          &:nth-child(4) {
-            @apply row-span-2 col-span-2;
-          }
         }
       }
 
       .photo-tile {
         animation: photosTileIn 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      @media (max-width: 1024px) {
+        ul {
+          columns: 2;
+        }
+      }
+
+      @media (max-width: 640px) {
+        ul {
+          columns: 1;
+        }
       }
     }
   }
@@ -541,6 +547,11 @@ body.theme-dark {
       @apply hover:bg-white/10;
     }
 
+    .nav-logo,
+    .nav-icon {
+      filter: brightness(0) invert(1);
+    }
+
     .control-center-panel {
       @apply bg-zinc-900/90 border-white/10;
     }
@@ -614,6 +625,10 @@ body.theme-dark {
   #photos .gallery,
   #photos .photos-body {
     @apply bg-zinc-900;
+  }
+
+  #photos .gallery ul li {
+    @apply bg-zinc-800 border-zinc-700;
   }
 
   #finder .content li p {

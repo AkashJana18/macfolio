@@ -1,5 +1,6 @@
 import WindowControls from "#components/WindowControls";
 import WindowWrapper from "#hoc/WindowWrapper";
+import useWindowStore from "#store/window";
 import clsx from "clsx";
 import { useMemo, useState } from "react";
 import {
@@ -72,6 +73,7 @@ const galleryImages = [
 
 const Photos = () => {
   const [activeSection, setActiveSection] = useState("library");
+  const { openWindow } = useWindowStore();
   const displayedImages = useMemo(
     () => galleryImages.filter(({ tags }) => tags.includes(activeSection)),
     [activeSection]
@@ -112,6 +114,12 @@ const Photos = () => {
                 key={id}
                 className="photo-tile"
                 style={{ animationDelay: `${index * 90}ms` }}
+                onClick={() =>
+                  openWindow("imgfile", {
+                    name: alt,
+                    imageUrl: src,
+                  })
+                }
               >
                 <img src={src} alt={alt} loading="lazy" />
               </li>

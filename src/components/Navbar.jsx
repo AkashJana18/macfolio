@@ -30,7 +30,7 @@ const Navbar = () => {
   return (
     <nav>
       <div>
-        <img src="/images/logo.svg" alt="apple logo" />
+        <img src="/images/logo.svg" alt="apple logo" className="nav-logo" />
         <p className="font-bold">Akash's Portfolio</p>
 
         <ul>
@@ -55,7 +55,11 @@ const Navbar = () => {
                     aria-label="Toggle control center"
                     aria-expanded={isControlCenterOpen}
                   >
-                    <img src={icon.img} alt="control-center" className="icon-hover" />
+                    <img
+                      src={icon.img}
+                      alt="control-center"
+                      className="nav-icon icon-hover"
+                    />
                   </button>
 
                   {isControlCenterOpen ? (
@@ -82,7 +86,7 @@ const Navbar = () => {
                 <img
                   src={icon.img}
                   alt={`icon-${icon.id}`}
-                  className="icon-hover"
+                  className="nav-icon icon-hover"
                 />
               )}
             </li>

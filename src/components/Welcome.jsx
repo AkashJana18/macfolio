@@ -74,15 +74,40 @@ const Welcome = () => {
       <p ref={subtitleRef}>
         {renderText(
           "Hey, I'm Akash! Welcome to my",
-          "text-3xl font-georama",
+          "text-xl sm:text-2xl lg:text-3xl font-georama",
           100
         )}
       </p>
       <h1 ref={titleRef} className="mt-7">
-        {renderText("Portfolio", "text-9xl font-georama italic")}
+        {renderText(
+          "Portfolio",
+          "text-5xl sm:text-7xl lg:text-9xl font-georama italic"
+        )}
       </h1>
       <div className="small-screen">
-        <p>This portfolio is build for desktop/tablet screens only.</p>
+        <p className="!text-gray-100 font-semibold">
+          Best viewed on a tablet or desktop.
+        </p>
+        <p>
+          This desktop portfolio needs more room. Everything you need is one tap
+          away:
+        </p>
+        <div className="welcome-links">
+          <a href="/files/resume.pdf" download>
+            Resume
+          </a>
+          <a href="https://akashjana.tech" target="_blank" rel="noopener noreferrer">
+            Portfolio
+          </a>
+          <a
+            href="https://github.com/AkashJana18"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a href="mailto:akashjana663@gmail.com">Email</a>
+        </div>
       </div>
     </section>
   );

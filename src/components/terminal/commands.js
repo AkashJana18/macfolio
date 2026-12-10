@@ -14,7 +14,8 @@ const WINDOW_ALIASES = {
 };
 
 const YOUTUBE_CHANNEL = "https://www.youtube.com/channel/UCyGcYXATwQpKcszhMo1Tpmw";
-const LINKTREE = "https://linktr.ee/akaverselive";
+const PORTFOLIO = "https://akashjana.tech";
+const GITHUB = "https://github.com/AkashJana18";
 
 const openKnownWindow = (openWindow, name) => {
   const target = WINDOW_ALIASES[name];
@@ -45,20 +46,17 @@ export const createCommands = ({ openWindow }) => {
       description: "print developer introduction",
       execute: () => ({
         output: [
-          "Akash is a frontend and Web3 developer focused on polished interfaces, motion, and product-minded builds.",
-          "He works across React, Next.js, TypeScript, Rust, and modern web stacks.",
+          "Akash is a Solana and full-stack engineer based in Mumbai.",
+          "He works in Rust and TypeScript on VM conformance tooling, consensus simulators, trading copilots, and the interfaces on top.",
+          "Solana Fellow with Superteam India, selected from 893 applicants.",
         ],
       }),
     },
     skills: {
-      description: "list frontend and web3 skills",
+      description: "list languages, backend, web3, and infra skills",
       execute: () => {
-        const featured = techStack.filter(({ category }) =>
-          ["Frontend", "Styling", "Web3"].includes(category)
-        );
-
         return {
-          output: featured.map(
+          output: techStack.map(
             ({ category, items }) => `${category}: ${items.join(", ")}`
           ),
         };
@@ -131,14 +129,16 @@ export const createCommands = ({ openWindow }) => {
     whoami: {
       description: "print short developer identity",
       execute: () => ({
-        output: ["akash: frontend engineer, Web3 builder, quiet shipper."],
+        output: ["akash: solana / rust engineer, full-stack, quiet shipper."],
       }),
     },
-    chess: {
-      description: "show chess and YouTube links",
+    links: {
+      description: "show portfolio, GitHub, and channel links",
       execute: () => ({
         output: [
-          `Chess + socials: ${LINKTREE}`,
+          `Portfolio: ${PORTFOLIO}`,
+          `GitHub: ${GITHUB}`,
+          `Email: akashjana663@gmail.com`,
           `YouTube: ${YOUTUBE_CHANNEL}`,
         ],
       }),
@@ -153,6 +153,7 @@ export const createCommands = ({ openWindow }) => {
         output: [
           "[sudo] password for recruiter: ********",
           "Access granted. Akash hired successfully.",
+          "Next step: akashjana663@gmail.com",
         ],
       }),
     },

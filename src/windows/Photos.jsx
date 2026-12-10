@@ -53,20 +53,20 @@ const galleryImages = [
   },
   {
     id: 6,
-    src: "/images/project-1.png",
-    alt: "Project interface screenshot",
+    src: "/images/projects/consensus.jpg",
+    alt: "Solana Consensus Lab interface",
     tags: ["library", "places", "memories"],
   },
   {
     id: 7,
-    src: "/images/project-2.png",
-    alt: "Dashboard design mockup",
+    src: "/images/projects/solean.jpg",
+    alt: "solean conformance harness preview",
     tags: ["library", "places"],
   },
   {
     id: 8,
-    src: "/images/project-3.png",
-    alt: "Creative web page preview",
+    src: "/images/projects/ghost.jpg",
+    alt: "Ghost prepaid gas app preview",
     tags: ["library", "places", "favorites"],
   },
 ];

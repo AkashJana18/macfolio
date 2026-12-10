@@ -49,12 +49,12 @@ const Contact = () => {
         <div className="w-full p-5 flex flex-col">
           {/* Micro bio line */}
           <h2 className="text-lg text-gray-600 text-cover">
-            Full Stack Developer · Always learning
+            Solana / Rust Engineer · Full-stack
           </h2>
 
           {/* Status + preferred hint */}
           <p className="text-gray-600">
-            Available for collaborations, freelance gig & chess match!
+            Open to full-time roles. Mumbai based, remote-friendly.
           </p>
 
           {/* Copy email button */}
@@ -78,12 +78,14 @@ const Contact = () => {
               )}
             </button>
             <a
-              href="https://linktr.ee/akaverselive"
+              href="https://akashjana.tech"
+              target="_blank"
+              rel="noopener noreferrer"
               className="contact-action group inline-flex items-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2 text-sm text-gray-700 shadow-sm
                      hover:shadow-md hover:bg-gray-50 active:scale-[0.98] transition"
             >
               <Link className="size-4 text-gray-600 group-hover:text-gray-800 transition" />
-              linktree: akaverselive
+              akashjana.tech
             </a>
           </div>
         </div>

@@ -1,16 +1,62 @@
-# React + Vite
+# Macfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A desktop-style portfolio for Akash Jana, a Solana and Rust engineer. It boots
+into a fake macOS desktop with a Finder of current projects, a PDF resume
+viewer, a photo gallery, an articles browser, and a working terminal.
 
-Currently, two official plugins are available:
+Live: [akash-macfolio.vercel.app](https://akash-macfolio.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Macfolio preview](public/og.jpg)
 
-## React Compiler
+## What you can do in it
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse six current projects in Finder, each with a write-up, screenshot, live
+  link, and source link.
+- Open `Resume.pdf` in a real PDF viewer and download it.
+- Run `help`, `about`, `skills`, `projects`, `open projects`, and
+  `sudo hire akash` in the terminal.
+- Read recent writing in the Articles window.
+- Switch between light and dark wallpapers.
 
-## Expanding the ESLint configuration
+The site is built for tablet and desktop screens. On phones it shows a short
+fallback card with the resume, canonical portfolio, GitHub, and email.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Stack
+
+- React 19 and Vite 7
+- Tailwind CSS 4
+- Zustand for window state
+- GSAP for the welcome animation
+- react-pdf for the resume viewer
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Content
+
+All projects, articles, tech stack, and about copy live in
+[`src/constants/index.js`](src/constants/index.js). Screenshots live in
+`public/images/projects/` and the resume lives at `public/files/resume.pdf`.
+
+## Links
+
+- Canonical portfolio: [akashjana.tech](https://akashjana.tech)
+- Next.js portfolio: [akashjana.vercel.app](https://akashjana.vercel.app)
+- GitHub: [github.com/AkashJana18](https://github.com/AkashJana18)
+- LinkedIn: [linkedin.com/in/akashjana](https://linkedin.com/in/akashjana)
+- Email: [akashjana663@gmail.com](mailto:akashjana663@gmail.com)
+
+## License
+
+Personal project. The copy, images, and resume are not licensed for reuse.
+Code structure is free to learn from.

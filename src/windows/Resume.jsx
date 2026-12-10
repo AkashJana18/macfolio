@@ -23,7 +23,7 @@ const Resume = () => {
         <h2 className="flex-1">Resume.pdf</h2>
 
         <a
-          href="files/resume.pdf"
+          href="files/Akash-Jana-Resume.pdf"
           download
           title="Download Resume"
           className="icon"
@@ -35,7 +35,7 @@ const Resume = () => {
       {/* PDF */}
       <div className="p-3 flex relative justify-center">
         <Document
-          file="files/resume.pdf"
+          file="files/Akash-Jana-Resume.pdf"
           onLoadSuccess={({ numPages }) => setNumPages(numPages)}
           loading={<p className="text-sm text-gray-400">Loading PDF…</p>}
         >

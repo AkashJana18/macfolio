@@ -93,7 +93,7 @@ const Welcome = () => {
           away:
         </p>
         <div className="welcome-links">
-          <a href="/files/resume.pdf" download>
+          <a href="/files/Akash-Jana-Resume.pdf" download>
             Resume
           </a>
           <a href="https://akashjana.tech" target="_blank" rel="noopener noreferrer">

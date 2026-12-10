@@ -46,7 +46,7 @@ npm run lint
 
 All projects, articles, tech stack, and about copy live in
 [`src/constants/index.js`](src/constants/index.js). Screenshots live in
-`public/images/projects/` and the resume lives at `public/files/resume.pdf`.
+`public/images/projects/` and the resume lives at `public/files/Akash-Jana-Resume.pdf`.
 
 ## Links
 
